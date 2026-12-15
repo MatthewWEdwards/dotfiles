@@ -34,7 +34,7 @@ displayd () {
 displaytv () { 
   xrandr \
     --output DP-0 \
-    --mode 2560x1440 \
+    --mode 1920x1080 \
     --primary \
     --output HDMI-0 \
     --same-as DP-0
