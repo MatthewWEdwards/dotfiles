@@ -3,11 +3,11 @@
 # html formatter utility function
 
 #######################################
-# HTML formatter
+# Format HTML files in place with tidy
 # Globals:
 #   None
 # Arguments:
-#   None
+#   files - The HTML files to format. Additional tidy options may also be passed
 # Aliases:
 #   None
 #######################################

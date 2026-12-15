@@ -3,7 +3,7 @@
 # discordup utility function
 
 #######################################
-# Install the most recently version of the discord RPM from the Downloads directory
+# Install the most recent version of the discord .deb package from the Downloads directory
 # Globals:
 #   HOME
 # Arguments:

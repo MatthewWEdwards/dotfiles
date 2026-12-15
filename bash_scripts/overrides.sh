@@ -3,7 +3,7 @@
 # Overridden commands
 
 #######################################
-# Override ssh with the -X flag for clipboard passthrough
+# Override ssh with the -X flag for X11 forwarding (clipboard passthrough)
 # Globals:
 #   None
 # Arguments:

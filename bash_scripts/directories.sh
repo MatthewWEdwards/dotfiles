@@ -1,11 +1,11 @@
 #!/bin/bash
 
-# Functions for setting the pwd to canonical directories on in msys
+# Functions for setting the pwd to canonical directories in msys
 
 #######################################
 # cd to the repository directory
 # Globals:
-#   None
+#   REPOS
 # Arguments:
 #   None
 # Aliases:
@@ -95,7 +95,7 @@ msys() {
 }
 
 #######################################
-# cd to the msys docusaurus repo
+# cd to the msys docusaurus directory
 # Globals:
 #   REPOS
 # Arguments:
@@ -134,13 +134,13 @@ docs() {
 }
 
 #######################################
-# cd to the fantome directory
+# cd to the fantome repo, or a subdirectory of it
 # Globals:
 #   REPOS
 # Arguments:
-#   None
+#   path - (Optional) The subdirectory of the fantome repo to cd to
 # Aliases:
-#   None
+#   f
 #######################################
 fantome() {
   cd $REPOS/fantome/$@

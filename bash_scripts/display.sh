@@ -1,12 +1,14 @@
-#/bin/bash
+#!/bin/bash
 
 # Functions for managing display configurations
 
 #######################################
-# Set display settings for Desktop setup
+# Set display settings for the desktop setup: DP-0 as primary, HDMI-0 in portrait to its right
 # Globals:
 #   None
 # Arguments:
+#   None
+# Aliases:
 #   None
 #######################################
 displayd () { 
@@ -21,10 +23,12 @@ displayd () {
 }
 
 #######################################
-# Set display settings for TV setup
+# Set display settings for the TV setup: HDMI-0 mirrors DP-0
 # Globals:
 #   None
 # Arguments:
+#   None
+# Aliases:
 #   None
 #######################################
 displaytv () { 

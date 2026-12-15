@@ -3,27 +3,30 @@
 # Functions for colorshifting monitors
 
 #######################################
-# Get Monitors
+# List the names of all connected monitors
 # Globals:
 #   None
 # Arguments:
 #   None
+# Aliases:
+#   None
 #######################################
-
 monitors()  {
   xrandr -q | grep -E '([^\s]*) connected' | grep -v "None" | cut -f 1 -d ' '
 }
 
 #######################################
-# Set brightness and hue to night
+# Set brightness and hue to night on all monitors
 # Globals:
 #   None
 # Arguments:
+#   None
+# Aliases:
 #   None
 #######################################
 night() {
-  RGB="1.0:0.75:0.50"
-  BRIGHTNESS=".8"
+  local RGB="1.0:0.75:0.50"
+  local BRIGHTNESS=".8"
   for m in $(monitors) ;
   do
     xrandr --output $m --gamma $RGB --brightness $BRIGHTNESS
@@ -31,32 +34,35 @@ night() {
 }
 
 #######################################
-# Set brightness and hue to dark night
+# Set brightness and hue to dark night on all monitors
 # Globals:
 #   None
 # Arguments:
+#   None
+# Aliases:
 #   None
 #######################################
 dnight() {
-  RGB="1.0:0.6:0.4"
-  BRIGHTNESS=".3"
+  local RGB="1.0:0.6:0.4"
+  local BRIGHTNESS=".3"
   for m in $(monitors) ;
   do
     xrandr --output $m --gamma $RGB --brightness $BRIGHTNESS
   done
 }
 
-
 #######################################
-# Set brightness and hue to day
+# Reset brightness and hue to day (no color shift, full brightness) on all monitors
 # Globals:
 #   None
 # Arguments:
+#   None
+# Aliases:
 #   None
 #######################################
 day() {
-  RGB=${RGB:=1.0:1.0:1.0}
-  BRIGHTNESS=${BRIGHTNESS:=1}
+  local RGB="1.0:1.0:1.0"
+  local BRIGHTNESS="1"
   for m in $(monitors) ;
   do
     xrandr --output $m --gamma $RGB --brightness $BRIGHTNESS
@@ -64,11 +70,14 @@ day() {
 }
 
 #######################################
-# Set screen color to an arbitrary. Default to night shift.
+# Set the hue and brightness of all monitors to arbitrary values. Defaults to a
+# night shift if the globals are unset.
 # Globals:
-#   RBG: The hue to set the color to in R:G:B floats . e.g.: 1.0:-.4:0.4
-#   BRIGHTNESS - A 0.0 - 1.0 float that is the brightness the screen is set to
+#   RGB - The hue as R:G:B floats, e.g. 1.0:0.6:0.4. Defaults to 1.0:0.6:0.4
+#   BRIGHTNESS - A 0.0 - 1.0 float for the screen brightness. Defaults to .50
 # Arguments:
+#   None
+# Aliases:
 #   None
 #######################################
 color() {

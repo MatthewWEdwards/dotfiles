@@ -1,12 +1,14 @@
-#/bin/bash
+#!/bin/bash
 
 # Functions for managing bluetooth on Ubuntu 22.04
 
 #######################################
-# Reset bluetooth on Ubuntu 22.04
+# Reset the bluetooth service and reload the btusb kernel module on Ubuntu 22.04
 # Globals:
 #   None
 # Arguments:
+#   None
+# Aliases:
 #   None
 #######################################
 bluetooth_reset () { 
@@ -32,10 +34,12 @@ bluetooth_reset () {
 }
 
 #######################################
-# Alias for bluetooth_reset
+# Shorthand for bluetooth_reset
 # Globals:
 #   None
 # Arguments:
+#   None
+# Aliases:
 #   None
 #######################################
 breset() {
@@ -43,10 +47,12 @@ breset() {
 }
 
 #######################################
-# Restart bluetoothd
+# Run bluetoothd in the foreground with debug logging, compat mode, and experimental features
 # Globals:
 #   None
 # Arguments:
+#   None
+# Aliases:
 #   None
 #######################################
 sbluetooth() {

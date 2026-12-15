@@ -8,7 +8,7 @@
 #   DESKTOP_IP
 # Arguments:
 #   file - The file to copy from the desktop
-#   dest - The des
+#   dest - The destination on the local system to save the file
 # Aliases:
 #   scpfd
 #######################################
@@ -21,14 +21,14 @@ from_desktop() {
 alias scpfd="from_desktop"
 
 #######################################
-# To be deleted
+# Copy file from local to desktop system
 # Globals:
 #   DESKTOP_IP
 # Arguments:
-#   file - The file to copy from the desktop
-#   dest - The destination on the local system to save the file
+#   file - The local file to copy to the desktop
+#   dest - The destination on the desktop to save the file
 # Aliases:
-#   logd
+#   scptd
 #######################################
 to_desktop() {
   # Files
@@ -71,11 +71,14 @@ from_server() {
 alias scpfs="from_server"
 
 #######################################
-# To be deleted
+# Copy file from local to server host
 # Globals:
-#   None
+#   SERVER_IP
 # Arguments:
-#   None
+#   file - The local file to copy to the server
+#   dest - The destination on the server to save the file
+# Aliases:
+#   scpts
 #######################################
 to_server() {
   # Files
@@ -88,7 +91,7 @@ alias scpts="to_server"
 #######################################
 # Log into server host
 # Globals:
-#   None
+#   SERVER_IP
 # Arguments:
 #   None
 # Aliases:
@@ -100,12 +103,12 @@ login_server() {
 alias logs="login_server"
 
 #######################################
-# Log into server host
+# Copy file from local to VM host
 # Globals:
 #   VMS_IP
 # Arguments:
-#   file - The file to copy from the VM host
-#   dest - The destination on the local system to save the file
+#   file - The local file to copy to the VM host
+#   dest - The destination on the VM host to save the file
 # Aliases:
 #   scptv
 #######################################

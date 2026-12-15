@@ -3,12 +3,19 @@
 # The Dotsync Bash Program
 
 #######################################
-# dotsync util for updating dotfiles
-# 
-# See help message for more details
+# Synchronize dotfiles between the dotfiles repo and the home directory.
+# By default, copies dotfiles from the repo to the home directory.
+# Run "dotsync -h" for more details.
 # Globals:
-#   None
+#   HOME
+#   REPOS
 # Arguments:
+#   -d - Show the difference between the repo and local dotfiles and exit
+#   -f - Don't prompt before overwriting files
+#   -g - Clone the dotfiles repo if it doesn't exist. Pull from / push to the remote
+#   -h - Display the help message
+#   -p - Copy local dotfiles to the repo instead
+# Aliases:
 #   None
 #######################################
 dotsync() {

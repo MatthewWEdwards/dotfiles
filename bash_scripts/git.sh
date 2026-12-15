@@ -7,7 +7,7 @@
 # Globals:
 #   None
 # Arguments:
-#   None
+#   args - (Optional) Additional arguments passed to git log
 # Aliases:
 #   None
 #######################################
@@ -16,11 +16,11 @@ gol() {
 }
 
 #######################################
-# "git one diff" - Show a diff of a rev and it's ancestor
+# "git one diff" - Show the diff between a rev and its parent
 # Globals:
 #   None
 # Arguments:
-#   rev - The rev to "god"
+#   rev - (Optional) The rev to diff. If omitted, show the diff of the working tree against HEAD
 # Aliases:
 #   None
 #######################################
