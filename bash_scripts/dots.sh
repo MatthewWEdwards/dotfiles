@@ -115,6 +115,7 @@ EOM
     done
     for f in ${dots[@]} ;
     do
+      mkdir -p "$(dirname "$HOME/$f")"
       cp $DOTFILES_DIR/${f:1} $HOME/$f
     done
     for d in ${dirs[@]} ;
@@ -128,6 +129,7 @@ EOM
     for f in ${dots[@]} ;
     do
       # Omit leading . in repo
+      mkdir -p "$(dirname "$DOTFILES_DIR/${f:1}")"
       cp $HOME/$f $DOTFILES_DIR/${f:1}
     done
     for d in ${dirs[@]} ;
