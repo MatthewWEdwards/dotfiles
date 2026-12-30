@@ -19,7 +19,7 @@
 #   None
 #######################################
 dotsync() {
-    dots=(".gitconfig" ".vimrc" ".bashrc" ".tmux.conf")
+    dots=(".gitconfig" ".vimrc" ".bashrc" ".tmux.conf" ".claude/CLAUDE.md")
     dirs=(".bash_scripts")
 
     read -r -d '' USAGE << EOM
